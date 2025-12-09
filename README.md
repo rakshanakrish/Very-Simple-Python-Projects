@@ -69,5 +69,38 @@ python main.py
 ```
 
 ## 📦 Requirements
+Most projects use only Python’s standard library.
+```nginx
+Python 3.x
+```
 
+## 🛠️ Project Structure
+```css
+Project-Name/
+ ├── main.py
+ ├── README.md
+ ├── sample_output.txt
+ └── notes/
+```
+
+## 🎓 Learning Outcomes
+
+- Python basics
+- Loops, functions, logic
+- Lists & dictionaries
+- File handling
+- Organizing projects
+- Writing documentation
+- Understanding SDLC models
+
+## 🤝 Contributing
+
+Contributions are welcome!
+You can:
+- Add new simple Python projects
+- Improve documentation
+- Add comments for beginners
+- Provide alternative versions (GUI, Agile model, etc.)
+
+**Fork → Modify → Pull Request**
 
