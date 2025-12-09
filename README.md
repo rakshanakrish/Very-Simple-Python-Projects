@@ -56,7 +56,7 @@ More projects will be added regularly.
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/Very-Simple-Python-Projects.git
+git clone https://github.com/rakshanakrish/Very-Simple-Python-Projects.git
 cd Very-Simple-Python-Projects
 ```
 ### 2️⃣ Navigate to a project
