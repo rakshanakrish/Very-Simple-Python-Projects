@@ -1,21 +1,24 @@
 # 🐍 Very Simple Python Projects
 
-*A collection of clean, beginner-friendly Python mini-projects designed for learning, practice, and portfolio building.*
+*A collection of clean, beginner-friendly Python mini-projects designed using simple logic and primarily following the **Waterfall Software Development Life Cycle (SDLC)** model.*
 
 ---
 
 ## 📖 Overview
 
 **Very Simple Python Projects** is a curated set of easy, practical, and minimal Python programs.  
+Most projects in this repository are planned, designed, and developed using the **Waterfall SDLC methodology**, making it ideal for beginners learning both Python and structured software development.
+
 Each project focuses on:
 
 - Clear structure  
 - Simple logic  
+- Waterfall-based development flow  
 - Beginner-friendly concepts  
 - Real-world usefulness  
 - Clean documentation  
 
-This repository is ideal for students, Python beginners, and anyone who wants to build small tools while learning programming fundamentals.
+This repository is ideal for students, Python beginners, and anyone who wants to build small tools while understanding fundamental SDLC concepts.
 
 ---
 
@@ -30,13 +33,15 @@ A simple attendance program built using the **Waterfall SDLC methodology**.
 - Mark Present / Absent  
 - View attendance report  
 - Save attendance to a **date-named file** (e.g., `attendance_2025-12-09.txt`)  
-- Fully documented development flow  
+- Fully documented Waterfall development flow  
 
-More projects will be added regularly.
+More projects will be added regularly, most following the **Waterfall model**.
 
 ---
 
 ## 🧩 Planned Projects
+
+All planned projects will be simple and likely developed using a **Waterfall-style workflow**, unless otherwise noted.
 
 - Basic Calculator  
 - Contact Book  
