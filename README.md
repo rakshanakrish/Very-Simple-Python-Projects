@@ -58,4 +58,16 @@ More projects will be added regularly.
 ```bash
 git clone https://github.com/<your-username>/Very-Simple-Python-Projects.git
 cd Very-Simple-Python-Projects
+```
+### 2️⃣ Navigate to a project
+```bash
+cd Simple-Attendance-System
+```
+### 3️⃣ Run the project
+```bash
+python main.py
+```
+
+## 📦 Requirements
+
 
